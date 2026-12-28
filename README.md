@@ -110,7 +110,6 @@ Helmet views estimate facing from tracked positions. Fallback tank meshes have f
 | [Sentry Godot SDK 2.4.0](https://github.com/getsentry/sentry-godot/tree/2.4.0) and godot-cpp | Local Windows extension build with additional scene registration. Standard SDK initialization remains enabled. |
 | C#, [.NET 10](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and WPF | Launcher, setup, save management, scenario editing and Spectator Studio |
 | PowerShell, Python, SCons and GitHub CLI | Build automation, packaging, verification and publishing |
-| OpenAI Codex, Image Gen and Sound | Development assistance, launcher illustration and additional fictional soldier voice lines |
 | TinyFish Research and [Tabler Icons](https://tabler.io/icons) | Source and attribution checks, plus MIT-licensed interface icons |
 
 Defilade belongs to RBGames. This community project is independent. The repository hosts the showcase and manual. The compiled mod is available under **Releases**, with dependency notices inside the ZIP.
